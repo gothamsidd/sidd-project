@@ -5,3 +5,6 @@ async function loadQuotes() {
   quotes = data.quotes;
 }
 loadQuotes();
+function getRandomQuote() {
+  return quotes[Math.floor(Math.random() * quotes.length)];
+}
