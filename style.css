@@ -7,3 +7,4 @@ header h1 { font-size: 1.5rem; color: #1a1a2e; }
 .quote-card { box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
 #quoteText { font-size: 1.2rem; line-height: 1.6; margin-bottom: 10px; }
 #quoteAuthor { color: #6b7280; font-style: italic; }
+#newQuoteBtn { background: #6c63ff; color: #fff; border: none; padding: 10px 24px; border-radius: 50px; cursor: pointer; margin-top: 16px; font-size: 0.95rem; }
