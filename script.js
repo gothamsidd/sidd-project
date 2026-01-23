@@ -13,3 +13,4 @@ function showQuote() {
   quoteAuthor.textContent = '— ' + q.author;
 }
 loadQuotes();
+document.getElementById('newQuoteBtn').addEventListener('click', showQuote);
