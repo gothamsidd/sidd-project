@@ -1,6 +1,10 @@
 let quotes = [];
 const quoteText = document.getElementById('quoteText');
 const quoteAuthor = document.getElementById('quoteAuthor');
+const newQuoteBtn = document.getElementById('newQuoteBtn');
+const moodBtns = document.querySelectorAll('.mood-btn');
+const moodEmojis = {amazing:'🤩',happy:'😊',neutral:'😐',sad:'😢',stressed:'😤'};
+
 async function loadQuotes() {
   const res = await fetch('./data/quotes.json');
   const data = await res.json();
@@ -12,5 +16,11 @@ function showQuote() {
   quoteText.textContent = q.text;
   quoteAuthor.textContent = '— ' + q.author;
 }
+newQuoteBtn.addEventListener('click', showQuote);
+moodBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    moodBtns.forEach(b => b.classList.remove('selected'));
+    btn.classList.add('selected');
+  });
+});
 loadQuotes();
-document.getElementById('newQuoteBtn').addEventListener('click', showQuote);
