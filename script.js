@@ -24,3 +24,11 @@ moodBtns.forEach(btn => {
   });
 });
 loadQuotes();
+function saveMood(mood) {
+  const history = JSON.parse(localStorage.getItem('moodHistory')||'[]');
+  const today = new Date().toISOString().split('T')[0];
+  const idx = history.findIndex(e=>e.date===today);
+  if(idx!==-1) history[idx].mood=mood;
+  else history.push({date:today,mood});
+  localStorage.setItem('moodHistory',JSON.stringify(history.slice(-30)));
+}
