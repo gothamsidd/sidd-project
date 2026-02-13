@@ -32,3 +32,8 @@ function saveMood(mood) {
   else history.push({date:today,mood});
   localStorage.setItem('moodHistory',JSON.stringify(history.slice(-30)));
 }
+function getTodayMood() {
+  const h = JSON.parse(localStorage.getItem('moodHistory')||'[]');
+  const today = new Date().toISOString().split('T')[0];
+  return h.find(e=>e.date===today);
+}
