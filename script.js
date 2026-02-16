@@ -37,3 +37,7 @@ function getTodayMood() {
   const today = new Date().toISOString().split('T')[0];
   return h.find(e=>e.date===today);
 }
+const todayMood = document.getElementById('todayMood');
+function updateTodayDisplay(mood) {
+  if(todayMood) todayMood.textContent = 'Today: ' + moodEmojis[mood] + ' ' + mood;
+}
