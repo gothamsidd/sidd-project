@@ -41,3 +41,13 @@ const todayMood = document.getElementById('todayMood');
 function updateTodayDisplay(mood) {
   if(todayMood) todayMood.textContent = 'Today: ' + moodEmojis[mood] + ' ' + mood;
 }
+const historyGrid = document.getElementById('historyGrid');
+function renderHistory() {
+  const h = JSON.parse(localStorage.getItem('moodHistory')||'[]');
+  if(!h.length){historyGrid.innerHTML='<p>No entries yet.</p>';return;}
+  historyGrid.innerHTML = h.slice().reverse().map(e=>{
+    const d = new Date(e.date).toLocaleDateString('en-US',{month:'short',day:'numeric'});
+    return '<div class="history-item"><div class="history-date">'+d+'</div><div class="history-emoji">'+(moodEmojis[e.mood]||'?')+'</div></div>';
+  }).join('');
+}
+renderHistory();
