@@ -51,3 +51,6 @@ function renderHistory() {
   }).join('');
 }
 renderHistory();
+document.getElementById('clearHistoryBtn').addEventListener('click',()=>{
+  if(confirm('Clear all history?')){localStorage.removeItem('moodHistory');renderHistory();}
+});
