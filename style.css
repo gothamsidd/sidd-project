@@ -26,3 +26,4 @@ body { color: #1a1a2e; line-height: 1.6; min-height: 100vh; }
 .history-emoji { font-size: 1.4rem; margin-top: 4px; }
 .clear-btn { background: transparent; border: 1px solid #e5e7eb; padding: 8px 20px; border-radius: 50px; cursor: pointer; color: #6b7280; font-size: 0.85rem; }
 .clear-btn:hover { border-color: #e74c3c; color: #e74c3c; }
+:root { --bg: #f0f2f5; --card: #fff; --text: #1a1a2e; --text2: #6b7280; --accent: #6c63ff; --border: #e5e7eb; }
