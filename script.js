@@ -54,3 +54,13 @@ renderHistory();
 document.getElementById('clearHistoryBtn').addEventListener('click',()=>{
   if(confirm('Clear all history?')){localStorage.removeItem('moodHistory');renderHistory();}
 });
+const dmBtn = document.getElementById('darkModeToggle');
+function toggleDark() {
+  const cur = document.documentElement.getAttribute('data-theme');
+  const next = cur==='dark'?'light':'dark';
+  if(next==='dark') document.documentElement.setAttribute('data-theme','dark');
+  else document.documentElement.removeAttribute('data-theme');
+  localStorage.setItem('theme',next);
+  dmBtn.textContent = next==='dark'?'☀️':'🌙';
+}
+dmBtn.addEventListener('click', toggleDark);
