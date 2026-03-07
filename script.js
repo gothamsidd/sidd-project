@@ -64,3 +64,7 @@ function toggleDark() {
   dmBtn.textContent = next==='dark'?'☀️':'🌙';
 }
 dmBtn.addEventListener('click', toggleDark);
+if(localStorage.getItem('theme')==='dark'){
+  document.documentElement.setAttribute('data-theme','dark');
+  dmBtn.textContent='☀️';
+}
