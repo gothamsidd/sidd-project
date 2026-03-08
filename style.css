@@ -28,3 +28,4 @@ body { color: #1a1a2e; line-height: 1.6; min-height: 100vh; }
 .clear-btn:hover { border-color: #e74c3c; color: #e74c3c; }
 :root { --bg: #f0f2f5; --card: #fff; --text: #1a1a2e; --text2: #6b7280; --accent: #6c63ff; --border: #e5e7eb; }
 [data-theme="dark"] { --bg: #0f0f1a; --card: #16213e; --text: #e0e0e0; --text2: #9ca3af; --border: #2d2d44; }
+.dm-btn { background: var(--card); border: 1px solid var(--border); border-radius: 50%; width: 40px; height: 40px; cursor: pointer; font-size: 1.2rem; }
