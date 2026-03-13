@@ -32,3 +32,4 @@ body { color: #1a1a2e; line-height: 1.6; min-height: 100vh; }
 header { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
 .logo { display: flex; align-items: center; gap: 10px; }
 .logo h1 { background: linear-gradient(135deg, #6c63ff, #e91e63); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+body { font-family: 'Inter', sans-serif; }
