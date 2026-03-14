@@ -33,3 +33,5 @@ header { display: flex; justify-content: space-between; align-items: center; pad
 .logo { display: flex; align-items: center; gap: 10px; }
 .logo h1 { background: linear-gradient(135deg, #6c63ff, #e91e63); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
 body { font-family: 'Inter', sans-serif; }
+.quote-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(135deg, #6c63ff, #e91e63); }
+.quote-card { position: relative; overflow: hidden; }
