@@ -35,3 +35,4 @@ header { display: flex; justify-content: space-between; align-items: center; pad
 body { font-family: 'Inter', sans-serif; }
 .quote-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(135deg, #6c63ff, #e91e63); }
 .quote-card { position: relative; overflow: hidden; }
+footer { text-align: center; padding: 30px 0; color: var(--text2); border-top: 1px solid var(--border); margin-top: 40px; font-size: 0.85rem; }
