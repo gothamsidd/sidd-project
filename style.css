@@ -45,3 +45,9 @@ footer { text-align: center; padding: 30px 0; color: var(--text2); border-top: 1
 .logo span { animation: pulse 2s infinite; font-size: 1.8rem; }
 #newQuoteBtn { transition: all 0.3s ease; }
 #newQuoteBtn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(108,99,255,0.3); }
+@media (max-width: 600px) {
+  .app { padding: 16px; }
+  .quote-card { padding: 24px 16px; }
+  .mood-selector { flex-wrap: wrap; }
+  .mood-btn { min-width: 70px; padding: 12px; }
+}
