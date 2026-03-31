@@ -56,3 +56,5 @@ footer { text-align: center; padding: 30px 0; color: var(--text2); border-top: 1
   .logo h1 { font-size: 1.2rem; }
 }
 .mood-btn.selected { transform: scale(1.05); }
+.history-item { transition: all 0.3s ease; }
+.history-item:hover { transform: scale(1.03); box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
