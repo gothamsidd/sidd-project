@@ -67,3 +67,4 @@ footer { text-align: center; padding: 30px 0; color: var(--text2); border-top: 1
 .mood-btn:nth-child(3){animation-delay:0.2s;}
 .mood-btn:nth-child(4){animation-delay:0.25s;}
 .mood-btn:nth-child(5){animation-delay:0.3s;}
+.quote-icon { font-size: 3rem; font-family: Georgia, serif; background: linear-gradient(135deg,#6c63ff,#e91e63); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
